@@ -1,0 +1,3 @@
+The Everything Counter changelog
+
+2026-12-16, v2026.12.16. Created The Everything Counter, a top down restaurant game where every menu item from the cross venue equivalence engine data lives in one made up restaurant. Orders get more ridiculous as you level up, stacking dishes inside each other. Chefs pull from front line bins, and runners, forklifts, conveyor belts and robots fetch everything else from lay down coolers, stand up fridges and dry stock shelves in a warehouse you build and expand. Front bins are set by ingredient and stock level, the Smash Lab invents new combo dishes, and progress saves on the device.
